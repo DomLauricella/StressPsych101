@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A brief Psych 101 guide to stress, cognitive appraisal, and how people respond.">
+  <title>What Is Stress? | Psych 101</title>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#main">PSYCH <span>101</span></a>
+    <nav aria-label="Page navigation"><a href="#example">The example</a><a href="#check">Quick check</a><a href="#sources">Sources</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <p class="eyebrow">Chapter 14.1 · A closer look</p>
+      <h1 id="title">What is <span>stress?</span></h1>
+      <p class="intro">Stress is a process of judging and responding to demands that seem threatening or overwhelming. It involves both the situation and how we understand it.</p>
+      <p class="hero-note">The same deadline. Two different experiences. Why?</p>
+    </section>
+
+    <section class="process" aria-labelledby="process-title">
+      <div class="section-heading"><p class="eyebrow">The basic idea</p><h2 id="process-title">From a situation to a response</h2></div>
+      <ol class="flow" aria-label="Stressor, then appraisal, then response">
+        <li><span class="step-label">The demand</span><h3>Stressor</h3><p>A challenging or threatening event, such as an upcoming deadline.</p></li>
+        <li><span class="step-label">Your interpretation</span><h3>Appraisal</h3><p>Your judgment of what the situation means and whether you can cope.</p></li>
+        <li><span class="step-label">Your reaction</span><h3>Response</h3><p>The emotional, physical, or behavioral changes that follow.</p></li>
+      </ol>
+      <p class="caption">A stressor is the demand. A stress response is your reaction to it.</p>
+    </section>
+
+    <section class="appraisal" aria-labelledby="appraisal-title">
+      <div><p class="eyebrow">Cognitive appraisal</p><h2 id="appraisal-title">How you read<br>the situation matters.</h2><p>Stress is more likely when a demand feels threatening and your coping options seem limited.</p></div>
+      <div class="questions"><div><span class="small-label">Primary appraisal</span><h3>“What does this mean for me?”</h3><p>Is this a threat, or a challenge with room to grow?</p></div><div><span class="small-label">Secondary appraisal</span><h3>“Can I handle it?”</h3><p>What resources or options do I have, and will they help?</p></div></div>
+    </section>
+
+    <section id="example" class="example" aria-labelledby="example-title">
+      <p class="eyebrow">An everyday example · fictional students</p><h2 id="example-title">One deadline, two perspectives.</h2>
+      <p class="scenario">Alex and Jordan both have a paper due on Friday.</p>
+      <div class="students">
+        <article><div class="student-heading"><span class="avatar" aria-hidden="true">A</span><h3>Alex</h3></div><p class="thought">“I have an outline and time to finish. This is challenging, but manageable.”</p><p><strong>Possible response:</strong> Some tension, with motivation to get started.</p></article>
+        <article><div class="student-heading"><span class="avatar" aria-hidden="true">J</span><h3>Jordan</h3></div><p class="thought">“I have two work shifts and no outline. I don’t see how I can finish.”</p><p><strong>Possible response:</strong> Feeling overwhelmed, with a racing heart.</p></article>
+      </div>
+      <p class="example-note">Their perceived resources differ, so their stress may differ too. Appraisal matters, and so do real demands and available support.</p>
+    </section>
+
+    <section class="reactions" aria-labelledby="reactions-title">
+      <p class="eyebrow">What you might notice</p><h2 id="reactions-title">Stress can show up in different ways.</h2>
+      <div class="reaction-grid"><div><h3>Emotional</h3><p>Feeling anxious, frustrated, or overwhelmed.</p></div><div><h3>Physical</h3><p>A faster heartbeat, sweating, or dry mouth.</p></div><div><h3>Behavioral</h3><p>Fidgeting, speaking faster, or taking action to address the demand.</p></div></div>
+      <p class="caption">These are possible reactions, not a checklist everyone experiences.</p>
+    </section>
+
+    <aside class="takeaway" aria-labelledby="takeaway-title"><p class="eyebrow" id="takeaway-title">The takeaway</p><p>Stress connects <strong>what happens</strong>, <strong>how you judge it</strong>, and <strong>how you respond</strong>.</p></aside>
+
+    <section id="check" class="check" aria-labelledby="check-title"><div><p class="eyebrow">Pause & reflect</p><h2 id="check-title">Check your understanding</h2><p>In the deadline example, what is the stressor, and what helps explain the different responses?</p></div><div class="answer-area"><button id="answer-button" type="button" aria-expanded="false" aria-controls="answer" hidden>Reveal answer</button><div id="answer"><p>The deadline is the stressor. Alex and Jordan judge the demand and their ability to cope differently, which can shape their responses.</p></div></div></section>
+
+    <section id="sources" class="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources & further reading</h2><p>Concepts summarized from these sources. The student example is illustrative.</p><ul><li><a href="https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress">OpenStax Psychology 2e · 14.1, “What Is Stress?”</a></li><li><a href="https://dictionary.apa.org/stress">APA Dictionary of Psychology · “Stress”</a></li></ul></section>
+  </main>
+  <footer><span>PSYCH 101</span><span>Chapter 14.1 · What Is Stress?</span></footer>
+<script>
+const answerButton = document.querySelector('#answer-button');
+const answer = document.querySelector('#answer');
+
+// Keep the answer readable when JavaScript is unavailable.
+answer.hidden = true;
+answerButton.hidden = false;
+
+answerButton.addEventListener('click', () => {
+  const expanded = answerButton.getAttribute('aria-expanded') === 'true';
+  answerButton.setAttribute('aria-expanded', String(!expanded));
+  answer.hidden = expanded;
+  answerButton.textContent = expanded ? 'Reveal answer' : 'Hide answer';
+});
+</script>
+</body>
+</html>
+
